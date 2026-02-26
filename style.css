@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --primary-color: #2b5876;
+  --secondary-color: #4e4376;
+  --weak-color: #fc8181;
+  --medium-color: #fbd38d;
+  --strong-color: #68d391;
+}
+
+main {
+  min-height: 100vh;
+  padding: 1px;
+  background: linear-gradient(45deg, #2b5876, #4e4376);
+}
+
+.generator {
+  width: 100%;
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 40px 30px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  margin-bottom: 50px;
+  font-size: 1.8rem;
+  text-align: center;
+  color: #2b5876;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  width: 200px;
+  height: 3px;
+  background-color: #2b5876;
+  border-radius: 5px;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.password-input {
+  padding: 5px 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+input,
+button {
+  outline: none;
+  border: none;
+}
+
+.password-input {
+  margin-bottom: 30px;
+}
+
+.password-input input {
+  flex: 1;
+  padding: 8px;
+  background-color: transparent;
+  caret-color: transparent;
+  color: #2b5876
+}
+
+.password-input span {
+  padding: 5px;
+  cursor: pointer;
+  
+}
+
+.password-input span svg path {
+  fill: #718096;
+  transition: 0.3s;
+}
+
+.password-input svg:hover path {
+  fill: #2b5876;
+}
+
+.container {
+  padding: 20px;
+  background-color: #f8fafc;
+  border-radius: 10px;
+}
+
+.container > div {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.container label {
+  font-size: 15px;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+.container input[type="range"] {
+  flex: 1;
+  width: 100%;
+  accent-color: #2b5876;
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+
+.container input[type="range"]:hover {
+  background-color: #113147;
+} 
+
+.container input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #2b5876;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+  position: relative;
+}
+
+.container input[type="checkbox"]:checked {
+  background-color: #2b5876;
+}
+
+.container input[type="checkbox"]::before {
+  content: "\2713";
+  font-size: 15px;
+  font-weight: 900;
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.password-length span {
+  padding: 5px;
+  background-color: #e2e8f0;
+  color: #2b5876;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 2px;
+}
+
+button {
+  width: 100%;
+  margin: 30px 0;
+  padding: 15px;
+  background: linear-gradient(45deg, #2b5876, #4a5568);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+.title {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #2b5876;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.progress {
+  height: 10px;
+  background-color: #edf2f7;
+  border-radius: 5px;
+  position: relative;
+}
+
+.progress span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 5px;
+  transition: 0.3s;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.progress.weak span {
+  background-color: #fc8181;
+}
+
+.progress.medium span {
+  background-color: #fbd38d;
+}
+
+.progress.strong span {
+  background-color: #68d391;
+}

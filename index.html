@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <main>
+    <div class="generator">
+      <h1>Password Generator</h1>
+      <div class="form-generator">
+        <div class="password-input">
+          <input type="text" readonly>
+          <span class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
+              <path
+                d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0 33-23.5 56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Zm160-240v-480 480Z" />
+            </svg>
+          </span>
+        </div>
+        <div class="container">
+          <div class="password-length">
+            <label for="length">Password Length</label>
+            <input type="range" name="length" id="length" step="1" min="6" max="24" value="12">
+            <span>12</span>
+          </div>
+          <div class="uppercase">
+            <label for="uppercase">Include Uppercase</label>
+            <input type="checkbox" name="uppercase" id="uppercase" class=" password-frame checked" data-id="ABCDEFGHIJKLMNOPQRSTUVWXYZ" checked>
+          </div>
+          <div class="lowercase">
+            <label for="lowercase">Include Lowercase</label>
+            <input type="checkbox" name="lowercase" id="lowercase" class=" password-frame checked" data-id="abcdefghijklmnopqrstuvwxyz" checked>
+          </div>
+          <div class="numbers">
+            <label for="numbers">Include Numbers</label>
+            <input type="checkbox" name="numbers" id="numbers" class=" password-frame checked" data-id="1234567890" checked>
+          </div>
+          <div class="symbols">
+            <label for="symbols">Include Symbols</label>
+            <input type="checkbox" name="symbols" id="symbols" class=" password-frame checked" data-id="!@#$%^&*()+=/?" checked>
+          </div>
+        </div>
+        <button>
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
+            <path
+              d="M600-240v-120H488q-32 54-87 87t-121 33q-100 0-170-70T40-480q0-100 70-170t170-70q66 0 121 33t87 87h272v80H434q-8-39-48-79.5T280-640q-66 0-113 47t-47 113q0 66 47 113t113 47q66 0 106-40.5t48-79.5h246v120h80v80H600ZM280-400q33 0 56.5-23.5T360-480q0-33-23.5-56.5T280-560q-33 0-56.5 23.5T200-480q0 33 23.5 56.5T280-400Zm0-80Zm571.5 228.5Q840-263 840-280t11.5-28.5Q863-320 880-320t28.5 11.5Q920-297 920-280t-11.5 28.5Q897-240 880-240t-28.5-11.5ZM840-400v-200h80v200h-80Z" />
+          </svg>
+          Generate Password
+        </button>
+
+      </div>
+      <div class="progress-container">
+        <div class="title">
+          <span class="strength">Password Strength:</span>
+          <span class="status">Strong</span>
+        </div>
+        <div class="progress">
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="./script.js"></script>
+</body>
+
+</html>
